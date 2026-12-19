@@ -1,3 +1,5 @@
+（自用，依靠AI进行有限维护）
+
 # Rules And Scripts
 
 ## 前言
